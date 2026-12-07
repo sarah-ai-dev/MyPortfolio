@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Sarah Khaled — AI Graduate</title><desc id="desc">A deep navy and muted lavender banner with abstract neural network details.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202a40"/><stop offset=".62" stop-color="#30334b"/><stop offset="1" stop-color="#514864"/></linearGradient><radialGradient id="glow"><stop stop-color="#b9a8ce" stop-opacity=".38"/><stop offset="1" stop-color="#b9a8ce" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="340" rx="26" fill="url(#bg)"/><circle cx="1000" cy="85" r="280" fill="url(#glow)"/>
+<g fill="none" stroke="#d7c4de" stroke-opacity=".34"><path d="M790 66 890 132 1030 56 1120 150 1000 248 875 230 790 66Z"/><path d="m890 132 110 116 30-192M875 230l155-174m-155 174 245-80"/></g>
+<g fill="#e9d8c8"><circle cx="790" cy="66" r="6"/><circle cx="890" cy="132" r="7"/><circle cx="1030" cy="56" r="6"/><circle cx="1120" cy="150" r="7"/><circle cx="1000" cy="248" r="6"/><circle cx="875" cy="230" r="6"/></g>
+<text x="76" y="82" fill="#e5d7ea" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">ARTIFICIAL INTELLIGENCE · MACHINE LEARNING</text>
+<text x="72" y="172" fill="#fffaf3" font-family="Georgia,serif" font-size="66" font-weight="700">Sarah Khaled</text>
+<text x="77" y="220" fill="#e6d8e9" font-family="Arial,sans-serif" font-size="23">AI Graduate  /  Aspiring AI Engineer</text>
+<rect x="77" y="256" width="246" height="38" rx="19" fill="#e5d7c8" fill-opacity=".13" stroke="#e5d7c8" stroke-opacity=".42"/><text x="96" y="281" fill="#f2e8dc" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">UNIVERSITY OF BISHA · 2026</text>
+</svg>
